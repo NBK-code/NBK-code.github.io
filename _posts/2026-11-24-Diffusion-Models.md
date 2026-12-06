@@ -170,7 +170,7 @@ Now we take the limit $$\Delta t \rightarrow dt$$ and $$\Delta x \rightarrow dx$
 
 <div>
 \begin{equation}
-p(dx) = \mathcal{N}(0,\sigma^2 dt). 
+p(dx) = \mathcal{N}(0,\sigma^2 dt).
 \end{equation}
 </div>
 
@@ -190,11 +190,11 @@ If in addition we also have a Brownian motion term, then
 
 <div>
 \begin{equation}
-dx = f(x,t)\, dt + g(x,t)\,dw, \label{eq:sde}
+dx = f(x,t)\, dt + g(x,t)\,dw,
 \end{equation}
 </div>
 
-where $$p(dw) = \mathcal{N}(0,\sigma^2 dt)$$. While we used $$dx$$ to denote the Brownian displacement in $$\eqref{eq:bm}$$, here $$dx$$ denotes the most general displacement, a part of which is contributed by the Brownian term $$dw$$. The drift $$f$$ pushes the particle in a definite direction, and $$g$$ sets how strongly it is shaken. It follows that, given the current position $$x$$ at time $$t$$,
+where $$p(dw) = \mathcal{N}(0,\sigma^2 dt)$$. While we used $$dx$$ to denote the Brownian displacement in (18), here $$dx$$ denotes the most general displacement, a part of which is contributed by the Brownian term $$dw$$. The drift $$f$$ pushes the particle in a definite direction, and $$g$$ sets how strongly it is shaken. It follows that, given the current position $$x$$ at time $$t$$,
 
 <div>
 \begin{equation}
@@ -214,7 +214,7 @@ Since we know the probability distribution of $$dw$$, it is easy to see (these a
 \mathbb{E}[dw^5] &= 0 \cr
 \mathbb{E}[dw^6] &= 15 \sigma^6 dt^3 \cr
 &\;\;\vdots
-\end{aligned} \label{eq:moments}
+\end{aligned}
 \end{equation}
 </div>
 
@@ -222,7 +222,7 @@ In general $$\mathbb{E}[dw^{2n}]\propto dt^n$$ and the odd moments vanish. So, r
 
 ## 2.4 Ito's Lemma
 
-Consider a function $$F(x(t), t)$$ where $$x(t)$$ evolves according to the SDE $$\eqref{eq:sde}$$. For a small displacement $$dx$$ and $$dt$$, a Taylor expansion tells us that $$F(x(t),t)$$ changes by
+Consider a function $$F(x(t), t)$$ where $$x(t)$$ evolves according to the SDE (20). For a small displacement $$dx$$ and $$dt$$, a Taylor expansion tells us that $$F(x(t),t)$$ changes by
 
 <div>
 \begin{equation}
@@ -254,7 +254,7 @@ dF = &\frac{\partial F}{\partial x}(f\,dt+g\,dw) + \frac{\partial F}{\partial t}
 \end{equation}
 </div>
 
-In ordinary calculus we keep only the first order terms for a small change $$dt$$, i.e. terms of size $$dt$$, and drop anything smaller ($$dt^{3/2}$$, $$dt^2$$, and so on). We apply the same rule here, but we must remember from $$\eqref{eq:moments}$$ that $$dw^2$$ is of the order of $$dt$$, not $$dt^2$$. So $$dw^2$$ must be kept, while $$dw\,dt\sim dt^{3/2}$$, $$dt^2$$ and $$dw^n$$ for $$n\ge 3$$ are all too small and are dropped. This gives the **Ito multiplication rules**:
+In ordinary calculus we keep only the first order terms for a small change $$dt$$, i.e. terms of size $$dt$$, and drop anything smaller ($$dt^{3/2}$$, $$dt^2$$, and so on). We apply the same rule here, but we must remember from (22) that $$dw^2$$ is of the order of $$dt$$, not $$dt^2$$. So $$dw^2$$ must be kept, while $$dw\,dt\sim dt^{3/2}$$, $$dt^2$$ and $$dw^n$$ for $$n\ge 3$$ are all too small and are dropped. This gives the **Ito multiplication rules**:
 
 <div>
 \begin{equation}
@@ -277,7 +277,7 @@ where we used $$\text{Var}[\Delta w^2]=\mathbb{E}[\Delta w^4]-\mathbb{E}[\Delta 
 \begin{aligned}
 dF &= \frac{\partial F}{\partial x}(f\,dt+g\,dw) + \frac{\partial F}{\partial t}dt + \frac{1}{2}\frac{\partial^2 F}{\partial x^2}g^2\sigma^2 dt \cr
 &=\left(\frac{\partial F}{\partial x}f+\frac{\partial F}{\partial t}+\frac{1}{2}\frac{\partial^2 F}{\partial x^2}g^2\sigma^2\right)dt+\frac{\partial F}{\partial x}g\,dw.
-\end{aligned} \label{eq:ito}
+\end{aligned}
 \end{equation}
 </div>
 
@@ -305,7 +305,7 @@ dx = f(x,t)\,dt+g(x,t)\,dw,
 
 we can ask for the probability density function $$p(x,t)$$ of the particles at time $$t$$. That is, $$p(x,t)\,dx$$ is the probability that a particle is found between positions $$x$$ and $$x+dx$$ at time $$t$$. (It is a density in $$x$$ only; $$t$$ is just a label.) The Fokker-Planck equation tells us how this density changes with time.
 
-Consider a smooth function $$F(x(t))$$ that does not depend explicitly on $$t$$. By Ito's lemma $$\eqref{eq:ito}$$, its change is
+Consider a smooth function $$F(x(t))$$ that does not depend explicitly on $$t$$. By Ito's lemma (28), its change is
 
 <div>
 \begin{equation}
@@ -357,7 +357,7 @@ In the second line we used integration by parts (once for the first term, twice 
 
 <div>
 \begin{equation}
-\frac{\partial p}{\partial t}(x,t) = -\frac{\partial}{\partial x}\big(p(x,t)f\big)+\frac{\sigma^2}{2}\frac{\partial^2}{\partial x^2}\big(p(x,t)g^2\big). \label{eq:fp}
+\frac{\partial p}{\partial t}(x,t) = -\frac{\partial}{\partial x}\big(p(x,t)f\big)+\frac{\sigma^2}{2}\frac{\partial^2}{\partial x^2}\big(p(x,t)g^2\big).
 \end{equation}
 </div>
 
@@ -375,7 +375,7 @@ Integrating once in $$x$$, and assuming that no probability flows in or out at i
 
 <div>
 \begin{equation}
-p_s(x)f=\frac{\sigma^2}{2}\frac{\partial}{\partial x}\big(p_s(x)g^2\big). \label{eq:zeroflux}
+p_s(x)f=\frac{\sigma^2}{2}\frac{\partial}{\partial x}\big(p_s(x)g^2\big).
 \end{equation}
 </div>
 
@@ -391,7 +391,7 @@ where the constant $$Z$$ makes $$\int p_s\,dx=1$$. In particular, the steady sta
 
 <div>
 \begin{equation}
-f(x,t) = -\frac{1}{2}\frac{dU(x)}{dx},\qquad g(x,t) = 1 \label{eq:langevinf}
+f(x,t) = -\frac{1}{2}\frac{dU(x)}{dx},\qquad g(x,t) = 1
 \end{equation}
 </div>
 
@@ -399,17 +399,17 @@ is
 
 <div>
 \begin{equation}
-p_s(x) = \frac{1}{Z}e^{-U(x)/\sigma^2}, \qquad Z=\int e^{-U(x)/\sigma^2}dx . \label{eq:langevinps}
+p_s(x) = \frac{1}{Z}e^{-U(x)/\sigma^2}, \qquad Z=\int e^{-U(x)/\sigma^2}dx .
 \end{equation}
 </div>
 
-You can check this directly: with $$p_s\propto e^{-U/\sigma^2}$$ we have $$\frac{\sigma^2}{2}\frac{dp_s}{dx}=-\frac{1}{2}\frac{dU}{dx}p_s=f\,p_s$$, which is $$\eqref{eq:zeroflux}$$.
+You can check this directly: with $$p_s\propto e^{-U/\sigma^2}$$ we have $$\frac{\sigma^2}{2}\frac{dp_s}{dx}=-\frac{1}{2}\frac{dU}{dx}p_s=f\,p_s$$, which is (38).
 
-**Langevin dynamics: sampling with the score.** Equation $$\eqref{eq:langevinps}$$ can be read the other way around. Suppose we want samples from some density $$p(x)$$. From $$\eqref{eq:langevinps}$$, $$\frac{d}{dx}\log p_s=-\frac{1}{\sigma^2}\frac{dU}{dx}$$, so the drift $$\eqref{eq:langevinf}$$ can be written as $$f=\frac{\sigma^2}{2}\frac{d}{dx}\log p$$. Hence the SDE
+**Langevin dynamics: sampling with the score.** Equation (41) can be read the other way around. Suppose we want samples from some density $$p(x)$$. From (41), $$\frac{d}{dx}\log p_s=-\frac{1}{\sigma^2}\frac{dU}{dx}$$, so the drift (40) can be written as $$f=\frac{\sigma^2}{2}\frac{d}{dx}\log p$$. Hence the SDE
 
 <div>
 \begin{equation}
-dx = \frac{\sigma^2}{2}\,\frac{\partial}{\partial x}\log p(x)\,dt + dw \label{eq:langevin}
+dx = \frac{\sigma^2}{2}\,\frac{\partial}{\partial x}\log p(x)\,dt + dw
 \end{equation}
 </div>
 
@@ -459,7 +459,7 @@ where $$t>m>s$$. This is called the Chapman-Kolmogorov equation. Similarly we ha
 
 <div>
 \begin{equation}
-P(x;t) = \int dk \, P(x;t\mid k;m)\,P(k;m) \label{eq:ck2}
+P(x;t) = \int dk \, P(x;t\mid k;m)\,P(k;m)
 \end{equation}
 </div>
 
@@ -479,7 +479,7 @@ where $$t>m>s$$. Choosing the intermediate time to be $$t$$ and the final time t
 
 <div>
 \begin{equation}
-P(x;t+dt\mid y;s)=\int_{-\infty}^{\infty} dk \, P(x;t+dt\mid k;t)\,P(k;t\mid y;s). \label{eq:unieq}
+P(x;t+dt\mid y;s)=\int_{-\infty}^{\infty} dk \, P(x;t+dt\mid k;t)\,P(k;t\mid y;s).
 \end{equation}
 </div>
 
@@ -491,7 +491,7 @@ In words: to be at $$x$$ at time $$t+dt$$, the particle was at some $$k$$ at tim
 \end{equation}
 </div>
 
-So $$\phi_t(\Delta,z,dt)$$ is the probability density of a jump of size $$\Delta$$, starting from $$z$$ at time $$t$$. In $$\eqref{eq:unieq}$$, substitute
+So $$\phi_t(\Delta,z,dt)$$ is the probability density of a jump of size $$\Delta$$, starting from $$z$$ at time $$t$$. In (49), substitute
 
 <div>
 \begin{equation}
@@ -503,7 +503,7 @@ k = \pm \infty &\implies \Delta = \mp \infty
 \end{equation}
 </div>
 
-(the minus sign in $$dk=-d\Delta$$ is cancelled by swapping the limits of integration). Therefore $$\eqref{eq:unieq}$$ becomes
+(the minus sign in $$dk=-d\Delta$$ is cancelled by swapping the limits of integration). Therefore (49) becomes
 
 <div>
 \begin{equation}
@@ -549,14 +549,14 @@ P(x;t+dt\mid y;s)-P(x;t\mid y;s) =& -\frac{\partial}{\partial x}\Big(\mathbb{E}_
 \end{equation}
 </div>
 
-This expansion in moments of the jump is known as the Kramers-Moyal expansion. We take the first and second moments of $$\phi_t(\Delta,x,dt)$$ to be of the order of $$dt$$ and the higher moments to be of order $$dt^n$$ with $$n>1$$. This can be motivated by looking at the moments of a discrete random walk (with a drift term) or at $$\eqref{eq:moments}$$. In the infinitesimal limit of $$dt$$, the higher order moments can be dropped. We name the first two moments
+This expansion in moments of the jump is known as the Kramers-Moyal expansion. We take the first and second moments of $$\phi_t(\Delta,x,dt)$$ to be of the order of $$dt$$ and the higher moments to be of order $$dt^n$$ with $$n>1$$. This can be motivated by looking at the moments of a discrete random walk (with a drift term) or at (22). In the infinitesimal limit of $$dt$$, the higher order moments can be dropped. We name the first two moments
 
 <div>
 \begin{equation}
 \begin{aligned}
 \mathbb{E}_{\Delta\sim \phi_t(\Delta,x,dt)}[\Delta] &:=f(x,t)\,dt \cr
 \mathbb{E}_{\Delta\sim \phi_t(\Delta,x,dt)}[\Delta^2] &:=g^2(x,t)\,dt
-\end{aligned} \label{eq:exp}
+\end{aligned}
 \end{equation}
 </div>
 
@@ -564,11 +564,11 @@ Dividing by $$dt$$ and letting $$dt\rightarrow 0$$, the left hand side becomes a
 
 <div>
 \begin{equation}
-\frac{\partial}{\partial t}P(x;t\mid y;s)=-\frac{\partial}{\partial x}\Big(f(x,t)\,P(x;t\mid y;s)\Big)+\frac{1}{2}\frac{\partial^2}{\partial x^2}\Big(g^2(x,t)\,P(x;t\mid y;s)\Big). \label{eq:fwdk}
+\frac{\partial}{\partial t}P(x;t\mid y;s)=-\frac{\partial}{\partial x}\Big(f(x,t)\,P(x;t\mid y;s)\Big)+\frac{1}{2}\frac{\partial^2}{\partial x^2}\Big(g^2(x,t)\,P(x;t\mid y;s)\Big).
 \end{equation}
 </div>
 
-This is the **forward Kolmogorov equation**, also called the Fokker-Planck equation. It is the same as $$\eqref{eq:fp}$$ with $$\sigma=1$$, but now derived without assuming an SDE: only the Markov property and the size of the moments were used. The equations $$\eqref{eq:exp}$$ can be used to define the dynamics of a single particle. The small change in a particle's position follows
+This is the **forward Kolmogorov equation**, also called the Fokker-Planck equation. It is the same as (36) with $$\sigma=1$$, but now derived without assuming an SDE: only the Markov property and the size of the moments were used. The equations (56) can be used to define the dynamics of a single particle. The small change in a particle's position follows
 
 <div>
 \begin{equation}
@@ -598,7 +598,7 @@ with the identification
 
 Why can the small jump be taken to be Gaussian? Over a time $$dt$$ the jump is the sum of many even smaller independent jumps, and by the central limit theorem such a sum tends to a Gaussian. This works because we assumed the higher moments vanish faster than $$dt$$, which means the path has no sudden jumps (it is continuous). It is not true for every Markov process: a process that occasionally makes a jump of fixed size (for example, a counter that goes up by one at random times) has $$\mathbb{E}[\Delta^n]\propto dt$$ for every $$n$$, and is not described by an SDE of this form.
 
-We could also have used the relation $$\eqref{eq:ck2}$$,
+We could also have used the relation (47),
 
 <div>
 \begin{equation}
@@ -606,11 +606,11 @@ P(x;t) = \int dk \, P(x;t\mid k;m)\,P(k;m),
 \end{equation}
 </div>
 
-to derive an equation for $$P(x;t)$$. Equivalently, multiply $$\eqref{eq:fwdk}$$ by $$P(y;s)$$ and integrate over $$y$$; since $$\int dy\,P(x;t\mid y;s)\,P(y;s)=P(x;t)$$, the same equation holds for the density itself:
+to derive an equation for $$P(x;t)$$. Equivalently, multiply (57) by $$P(y;s)$$ and integrate over $$y$$; since $$\int dy\,P(x;t\mid y;s)\,P(y;s)=P(x;t)$$, the same equation holds for the density itself:
 
 <div>
 \begin{equation}
-\frac{\partial}{\partial t}P(x;t)=-\frac{\partial}{\partial x}\Big(f(x,t)\,P(x;t)\Big)+\frac{1}{2}\frac{\partial^2}{\partial x^2}\Big(g^2(x,t)\,P(x;t)\Big). \label{eq:for2}
+\frac{\partial}{\partial t}P(x;t)=-\frac{\partial}{\partial x}\Big(f(x,t)\,P(x;t)\Big)+\frac{1}{2}\frac{\partial^2}{\partial x^2}\Big(g^2(x,t)\,P(x;t)\Big).
 \end{equation}
 </div>
 
@@ -660,7 +660,7 @@ P(x;t\mid y;s-ds)&=\int_{-\infty}^{\infty} dk \, P(x;t\mid k;s)\,P(k;s\mid y;s-d
 \end{equation}
 </div>
 
-Notice a difference from the forward case. Here the jump density $$\phi_{s-ds}(\Delta,y,ds)$$ always starts from the fixed point $$y$$, and only $$P(x;t\mid y+\Delta;s)$$ is Taylor expanded. So the derivatives act on $$P$$ alone, and $$f$$, $$g$$ end up *outside* the derivatives. Using $$\eqref{eq:exp}$$, we get
+Notice a difference from the forward case. Here the jump density $$\phi_{s-ds}(\Delta,y,ds)$$ always starts from the fixed point $$y$$, and only $$P(x;t\mid y+\Delta;s)$$ is Taylor expanded. So the derivatives act on $$P$$ alone, and $$f$$, $$g$$ end up *outside* the derivatives. Using (56), we get
 
 $$
 P(x;t\mid y;s-ds)-P(x;t\mid y;s)=f(y,s-ds)\,ds\,\frac{\partial}{\partial y}P(x;t\mid y;s)+\frac{1}{2}g^2(y,s-ds)\,ds\,\frac{\partial^2}{\partial y^2}P(x;t\mid y;s).
@@ -670,7 +670,7 @@ In the limit $$ds \rightarrow 0$$, the left hand side divided by $$ds$$ becomes 
 
 <div>
 \begin{equation}
-\displaystyle -\frac{\partial}{\partial s}P(x;t\mid y;s)=f(y,s)\frac{\partial}{\partial y}P(x;t\mid y;s)+\frac{1}{2}g^2(y,s)\frac{\partial^2}{\partial y^2}P(x;t\mid y;s). \label{eq:back}
+\displaystyle -\frac{\partial}{\partial s}P(x;t\mid y;s)=f(y,s)\frac{\partial}{\partial y}P(x;t\mid y;s)+\frac{1}{2}g^2(y,s)\frac{\partial^2}{\partial y^2}P(x;t\mid y;s).
 \end{equation}
 </div>
 
@@ -694,7 +694,7 @@ We want a differential equation where time $$s$$ is a variable (and time $$t$$ i
 \end{equation}
 </div>
 
-Next we apply equations $$\eqref{eq:for2}$$ and $$\eqref{eq:back}$$ to this expression (the forward equation for $$P(y;s)$$, with $$x,t$$ renamed $$y,s$$, and the backward equation for $$P(x;t\mid y;s)$$). We also replace $$P(x;t\mid y;s)=P(y;s,x;t)/P(y;s)$$:
+Next we apply equations (62) and (67) to this expression (the forward equation for $$P(y;s)$$, with $$x,t$$ renamed $$y,s$$, and the backward equation for $$P(x;t\mid y;s)$$). We also replace $$P(x;t\mid y;s)=P(y;s,x;t)/P(y;s)$$:
 
 $$
 \begin{aligned}
@@ -724,7 +724,7 @@ First notice that the 1st and the 3rd terms can be combined into a single deriva
 \frac{\partial}{\partial s}P(y;s\mid x;t)=&-\frac{\partial}{\partial y}\big(f(y,s)P(y;s\mid x;t)\big) \cr
 &-\frac{1}{2}g^2(y,s)P(y;s)\frac{\partial^2}{\partial y^2}\frac{P(y;s\mid x;t)}{P(y;s)} \cr
 &+\frac{1}{2}\frac{P(y;s\mid x;t)}{P(y;s)}\frac{\partial^2}{\partial y^2}\big(g^2(y,s)P(y;s)\big)
-\end{aligned} \label{eq:inter}
+\end{aligned}
 \end{equation}
 </div>
 
@@ -740,7 +740,7 @@ Next we use the product rule for second derivatives, $$(AB)^{\prime\prime}=AB^{\
 \end{equation}
 </div>
 
-Using this to replace the second line of $$\eqref{eq:inter}$$, equation $$\eqref{eq:inter}$$ becomes
+Using this to replace the second line of (70), equation (70) becomes
 
 <div>
 \begin{equation}
@@ -760,11 +760,11 @@ The second and fourth lines are again a product rule, $$BA^{\prime\prime}+A^{\pr
 \begin{aligned}
 \frac{\partial}{\partial s}P(y;s\mid x;t)=&-\frac{\partial}{\partial y}\left(f(y,s)P(y;s\mid x;t)-\frac{P(y;s\mid x;t)}{P(y;s)}\frac{\partial}{\partial y}\big(g^2(y,s)P(y;s)\big)\right) \cr
 &-\frac{1}{2}\frac{\partial^2}{\partial y^2}\big(g^2(y,s)P(y;s\mid x;t)\big)
-\end{aligned} \label{eq:revs}
+\end{aligned}
 \end{equation}
 </div>
 
-This equation *almost* has the form of a Fokker-Planck equation, but compare it carefully with $$\eqref{eq:for2}$$: the second derivative term has a **minus** sign. Read with $$s$$ increasing, it would describe probability that *un*-spreads, which is not a diffusion. The sign is telling us that this equation naturally runs *backwards* in time, from $$t$$ down to earlier times $$s$$. So let us use a clock that runs backwards. Define the reverse time
+This equation *almost* has the form of a Fokker-Planck equation, but compare it carefully with (62): the second derivative term has a **minus** sign. Read with $$s$$ increasing, it would describe probability that *un*-spreads, which is not a diffusion. The sign is telling us that this equation naturally runs *backwards* in time, from $$t$$ down to earlier times $$s$$. So let us use a clock that runs backwards. Define the reverse time
 
 <div>
 \begin{equation}
@@ -772,7 +772,7 @@ This equation *almost* has the form of a Fokker-Planck equation, but compare it 
 \end{equation}
 </div>
 
-which starts at $$0$$ when $$s=t$$ and grows as $$s$$ decreases. Since $$\frac{\partial}{\partial \tau}=-\frac{\partial}{\partial s}$$, equation $$\eqref{eq:revs}$$ becomes
+which starts at $$0$$ when $$s=t$$ and grows as $$s$$ decreases. Since $$\frac{\partial}{\partial \tau}=-\frac{\partial}{\partial s}$$, equation (73) becomes
 
 <div>
 \begin{equation}
@@ -792,7 +792,7 @@ Now this is a genuine Fokker-Planck (forward Kolmogorov) equation in the time $$
 
 <div>
 \begin{equation}
-dy = \left(f(y,s)-\frac{1}{P(y;s)}\frac{\partial}{\partial y}\big(g^2(y,s)P(y;s)\big)\right)ds+g(y,s)\,d\bar w. \label{eq:revsde}
+dy = \left(f(y,s)-\frac{1}{P(y;s)}\frac{\partial}{\partial y}\big(g^2(y,s)P(y;s)\big)\right)ds+g(y,s)\,d\bar w.
 \end{equation}
 </div>
 
@@ -806,13 +806,13 @@ Diffusion models use SDEs where the drift is linear in $$x$$. These are special 
 
 <div>
 \begin{equation}
-dx = a(t)\,x\,dt + b(t)\,dw,\qquad x(0)=x_0 . \label{eq:linsde}
+dx = a(t)\,x\,dt + b(t)\,dw,\qquad x(0)=x_0 .
 \end{equation}
 </div>
 
 Why Gaussian? Each step is $$x_{t+dt}=(1+a\,dt)x_t+b\,dw$$: a linear combination of the previous value and a fresh Gaussian kick. Starting from a fixed $$x_0$$, $$x(t)$$ is therefore a linear combination of independent Gaussians, which is Gaussian. A Gaussian is fully described by its mean and variance, so we only need those two numbers.
 
-**Mean.** Taking the expectation of $$\eqref{eq:linsde}$$ and using $$\mathbb{E}[dw]=0$$, the mean $$m(t)=\mathbb{E}[x(t)]$$ satisfies $$\frac{dm}{dt}=a(t)\,m$$, so
+**Mean.** Taking the expectation of (78) and using $$\mathbb{E}[dw]=0$$, the mean $$m(t)=\mathbb{E}[x(t)]$$ satisfies $$\frac{dm}{dt}=a(t)\,m$$, so
 
 <div>
 \begin{equation}
@@ -820,7 +820,7 @@ m(t)=x_0\,e^{A(t)},\qquad A(t)=\int_0^t a(u)\,du .
 \end{equation}
 </div>
 
-**Variance.** Apply Ito's lemma $$\eqref{eq:ito}$$ (with $$\sigma=1$$) to $$F=x^2$$: $$\frac{\partial F}{\partial x}=2x$$ and $$\frac{\partial^2F}{\partial x^2}=2$$, so
+**Variance.** Apply Ito's lemma (28) (with $$\sigma=1$$) to $$F=x^2$$: $$\frac{\partial F}{\partial x}=2x$$ and $$\frac{\partial^2F}{\partial x^2}=2$$, so
 
 <div>
 \begin{equation}
@@ -844,11 +844,11 @@ v(t)=\int_0^t b^2(u)\,e^{2(A(t)-A(u))}\,du .
 \end{equation}
 </div>
 
-So for the linear SDE $$\eqref{eq:linsde}$$,
+So for the linear SDE (78),
 
 <div>
 \begin{equation}
-P(x;t\mid x_0;0)=\mathcal{N}\left(x_0\,e^{A(t)},\ \int_0^t b^2(u)\,e^{2(A(t)-A(u))}\,du\right). \label{eq:lingauss}
+P(x;t\mid x_0;0)=\mathcal{N}\left(x_0\,e^{A(t)},\ \int_0^t b^2(u)\,e^{2(A(t)-A(u))}\,du\right).
 \end{equation}
 </div>
 
@@ -905,15 +905,15 @@ Usually we restrict ourselves to SDEs of the form
 
 <div>
 \begin{equation}
-d\mathbf{x}=-\frac{1}{2}\beta(t)\,\mathbf{x}\,dt+\sqrt{\beta(t)}\,d\mathbf{w}, \label{eq:vpsde}
+d\mathbf{x}=-\frac{1}{2}\beta(t)\,\mathbf{x}\,dt+\sqrt{\beta(t)}\,d\mathbf{w},
 \end{equation}
 </div>
 
-where $$\beta(t)>0$$ is a chosen *noise schedule*. So $$\mathbf{f}(\mathbf{x},t)=-\frac{1}{2}\beta(t)\mathbf{x}$$ and $$g(t)=\sqrt{\beta(t)}$$. The drift slowly shrinks $$\mathbf{x}$$ towards the origin while noise is added. The two are balanced so that, if the data has unit variance, the variance stays $$1$$ for all time (we will see this below). For this reason $$\eqref{eq:vpsde}$$ is called the *variance preserving* (VP) SDE. Another common choice is the *variance exploding* (VE) SDE, $$d\mathbf{x}=\sqrt{d[\sigma^2(t)]/dt}\;d\mathbf{w}$$, which has no drift and lets the variance grow. Both are special cases of the general form above. The reverse process for the VP SDE is
+where $$\beta(t)>0$$ is a chosen *noise schedule*. So $$\mathbf{f}(\mathbf{x},t)=-\frac{1}{2}\beta(t)\mathbf{x}$$ and $$g(t)=\sqrt{\beta(t)}$$. The drift slowly shrinks $$\mathbf{x}$$ towards the origin while noise is added. The two are balanced so that, if the data has unit variance, the variance stays $$1$$ for all time (we will see this below). For this reason (87) is called the *variance preserving* (VP) SDE. Another common choice is the *variance exploding* (VE) SDE, $$d\mathbf{x}=\sqrt{d[\sigma^2(t)]/dt}\;d\mathbf{w}$$, which has no drift and lets the variance grow. Both are special cases of the general form above. The reverse process for the VP SDE is
 
 <div>
 \begin{equation}
-d\mathbf{x}=\left(-\frac{1}{2}\beta(t)\,\mathbf{x}-\beta(t)\nabla_{\mathbf{x}}\log P(\mathbf{x},t)\right)dt+\sqrt{\beta(t)}\,d\bar{\mathbf{w}}\qquad(dt\lt 0). \label{eq:vprev}
+d\mathbf{x}=\left(-\frac{1}{2}\beta(t)\,\mathbf{x}-\beta(t)\nabla_{\mathbf{x}}\log P(\mathbf{x},t)\right)dt+\sqrt{\beta(t)}\,d\bar{\mathbf{w}}\qquad(dt\lt 0).
 \end{equation}
 </div>
 
@@ -931,7 +931,7 @@ where we used the fact that $$d\mathbf{w}\sim\mathcal{N}(0,dt\,\mathbf{I})$$ can
 
 <div>
 \begin{equation}
-\mathbf{x}_{t+dt} = \left(1-\frac{1}{2}\beta(t)\,dt\right)\mathbf{x}_t+\sqrt{\beta(t)\,dt}\;\epsilon. \label{eq:dis}
+\mathbf{x}_{t+dt} = \left(1-\frac{1}{2}\beta(t)\,dt\right)\mathbf{x}_t+\sqrt{\beta(t)\,dt}\;\epsilon.
 \end{equation}
 </div>
 
@@ -939,11 +939,11 @@ This expression is valid only for an infinitesimal interval $$dt$$. To generaliz
 
 <div>
 \begin{equation}
-\mathbf{x}_{t+\Delta t} = \sqrt{1-\beta(t)\Delta t}\;\mathbf{x}_t+\sqrt{\beta(t)\Delta t}\;\epsilon, \label{eq:ddpm}
+\mathbf{x}_{t+\Delta t} = \sqrt{1-\beta(t)\Delta t}\;\mathbf{x}_t+\sqrt{\beta(t)\Delta t}\;\epsilon,
 \end{equation}
 </div>
 
-which reduces to $$\eqref{eq:dis}$$ in the small $$\Delta t$$ limit, since $$\sqrt{1-\beta\Delta t}\approx1-\frac{1}{2}\beta\Delta t$$. Equation $$\eqref{eq:ddpm}$$ has a nice property: if $$\mathbf{x}_t$$ has variance $$1$$ (in each coordinate), then $$\mathbf{x}_{t+\Delta t}$$ has variance $$(1-\beta\Delta t)+\beta\Delta t=1$$. This is the variance preserving property. Writing $$\beta_i=\beta(t)\Delta t$$, equation $$\eqref{eq:ddpm}$$ is exactly the noising step $$\mathbf{x}_{i}=\sqrt{1-\beta_i}\,\mathbf{x}_{i-1}+\sqrt{\beta_i}\,\epsilon$$ of the well known DDPM paper (Ho et al., 2020). So DDPM is a discretized version of the VP SDE.
+which reduces to (90) in the small $$\Delta t$$ limit, since $$\sqrt{1-\beta\Delta t}\approx1-\frac{1}{2}\beta\Delta t$$. Equation (91) has a nice property: if $$\mathbf{x}_t$$ has variance $$1$$ (in each coordinate), then $$\mathbf{x}_{t+\Delta t}$$ has variance $$(1-\beta\Delta t)+\beta\Delta t=1$$. This is the variance preserving property. Writing $$\beta_i=\beta(t)\Delta t$$, equation (91) is exactly the noising step $$\mathbf{x}_{i}=\sqrt{1-\beta_i}\,\mathbf{x}_{i-1}+\sqrt{\beta_i}\,\epsilon$$ of the well known DDPM paper (Ho et al., 2020). So DDPM is a discretized version of the VP SDE.
 
 ## 3.3 The Transition Probability
 
@@ -1051,25 +1051,25 @@ So the transition probability simplifies to
 
 <div>
 \begin{equation}
-P(\mathbf{x}_t,t\mid\mathbf{x}_0,0)= \mathcal{N}\left(\mathbf{x}_0\,\exp\left(-\frac{1}{2}\int_{0}^{t}\beta(u)\,du\right),\;\left(1-\exp\left(-\int_{0}^{t}\beta(u)\,du\right)\right)\mathbf{I}\right). \label{eq:difffinal}
+P(\mathbf{x}_t,t\mid\mathbf{x}_0,0)= \mathcal{N}\left(\mathbf{x}_0\,\exp\left(-\frac{1}{2}\int_{0}^{t}\beta(u)\,du\right),\;\left(1-\exp\left(-\int_{0}^{t}\beta(u)\,du\right)\right)\mathbf{I}\right).
 \end{equation}
 </div>
 
-**Check with Section 2.10.** The VP SDE $$\eqref{eq:vpsde}$$ is a linear SDE with $$a(t)=-\frac{1}{2}\beta(t)$$ and $$b(t)=\sqrt{\beta(t)}$$, applied to each coordinate. Then $$A(t)=-\frac{1}{2}B(t)$$, the mean in $$\eqref{eq:lingauss}$$ is $$\mathbf{x}_0e^{-B(t)/2}$$, and the variance is $$\int_0^t\beta(u)e^{-(B(t)-B(u))}du=1-e^{-B(t)}$$. This agrees with $$\eqref{eq:difffinal}$$.
+**Check with Section 2.10.** The VP SDE (87) is a linear SDE with $$a(t)=-\frac{1}{2}\beta(t)$$ and $$b(t)=\sqrt{\beta(t)}$$, applied to each coordinate. Then $$A(t)=-\frac{1}{2}B(t)$$, the mean in (83) is $$\mathbf{x}_0e^{-B(t)/2}$$, and the variance is $$\int_0^t\beta(u)e^{-(B(t)-B(u))}du=1-e^{-B(t)}$$. This agrees with (102).
 
 It will be convenient to give names to these two quantities:
 
 <div>
 \begin{equation}
-\alpha_t=\exp\left(-\frac{1}{2}\int_0^t\beta(u)\,du\right),\qquad \sigma_t^2=1-\alpha_t^2 . \label{eq:alphasigma}
+\alpha_t=\exp\left(-\frac{1}{2}\int_0^t\beta(u)\,du\right),\qquad \sigma_t^2=1-\alpha_t^2 .
 \end{equation}
 </div>
 
-(Not to be confused with the $$\sigma$$ of the Brownian motion, which we have set to $$1$$.) Then $$\eqref{eq:difffinal}$$ simply says that a noised sample at time $$t$$ can be produced in one shot:
+(Not to be confused with the $$\sigma$$ of the Brownian motion, which we have set to $$1$$.) Then (102) simply says that a noised sample at time $$t$$ can be produced in one shot:
 
 <div>
 \begin{equation}
-\mathbf{x}_t=\alpha_t\,\mathbf{x}_0+\sigma_t\,\epsilon,\qquad\epsilon\sim\mathcal{N}(0,\mathbf{I}). \label{eq:oneshot}
+\mathbf{x}_t=\alpha_t\,\mathbf{x}_0+\sigma_t\,\epsilon,\qquad\epsilon\sim\mathcal{N}(0,\mathbf{I}).
 \end{equation}
 </div>
 
@@ -1099,21 +1099,21 @@ This is a Fokker-Planck equation with *no* diffusion term and drift $$\mathbf{f}
 
 <div>
 \begin{equation}
-\frac{d\mathbf{x}}{dt}=\mathbf{f}(\mathbf{x},t)-\frac{1}{2}g^2(t)\nabla_{\mathbf{x}}\log P(\mathbf{x},t) \label{eq:pfode}
+\frac{d\mathbf{x}}{dt}=\mathbf{f}(\mathbf{x},t)-\frac{1}{2}g^2(t)\nabla_{\mathbf{x}}\log P(\mathbf{x},t)
 \end{equation}
 </div>
 
-produces the same densities $$P(\mathbf{x},t)$$ as the SDE. It is called the **probability flow ODE**. Individual paths are different (the ODE paths are smooth and deterministic, the SDE paths are jagged), but the distribution at each time is the same. Compared with the reverse SDE, the score term has a factor $$\frac{1}{2}$$ and there is no noise. Since an ODE can be run in either direction, we can start from $$\mathbf{x}_T\sim\mathcal{N}(0,\mathbf{I})$$ and integrate $$\eqref{eq:pfode}$$ backwards to $$t=0$$ to generate data. This is the basis of fast deterministic samplers such as DDIM, and it links diffusion models to ODE-based generative models such as continuous normalizing flows and flow matching.
+produces the same densities $$P(\mathbf{x},t)$$ as the SDE. It is called the **probability flow ODE**. Individual paths are different (the ODE paths are smooth and deterministic, the SDE paths are jagged), but the distribution at each time is the same. Compared with the reverse SDE, the score term has a factor $$\frac{1}{2}$$ and there is no noise. Since an ODE can be run in either direction, we can start from $$\mathbf{x}_T\sim\mathcal{N}(0,\mathbf{I})$$ and integrate (107) backwards to $$t=0$$ to generate data. This is the basis of fast deterministic samplers such as DDIM, and it links diffusion models to ODE-based generative models such as continuous normalizing flows and flow matching.
 
 # 4. Score Matching
 
 ## 4.1 The Score and Why We Learn It
 
-To use the reverse SDE $$\eqref{eq:vprev}$$ (or the probability flow ODE), all we need is a way to learn $$\nabla_{\mathbf{x}}\log P(\mathbf{x}_t,t)$$, the *score* of the noised data at every time $$t$$. For this we use a neural network $$\mathbf{s}_{\theta}(\mathbf{x}_t,t)$$ (called the score network, or score model) with parameters $$\theta$$. It takes a noisy sample and the time as input and outputs a vector of the same size. The loss function would be
+To use the reverse SDE (88) (or the probability flow ODE), all we need is a way to learn $$\nabla_{\mathbf{x}}\log P(\mathbf{x}_t,t)$$, the *score* of the noised data at every time $$t$$. For this we use a neural network $$\mathbf{s}_{\theta}(\mathbf{x}_t,t)$$ (called the score network, or score model) with parameters $$\theta$$. It takes a noisy sample and the time as input and outputs a vector of the same size. The loss function would be
 
 <div>
 \begin{equation}
-\mathcal{L}(\theta)=\mathbb{E}_{P(\mathbf{x}_t,t)}\Big[\big\Vert \mathbf{s}_{\theta}(\mathbf{x}_t,t) - \nabla_{\mathbf{x}}\log P(\mathbf{x}_t,t)\big\Vert^2\Big]. \label{eq:smloss}
+\mathcal{L}(\theta)=\mathbb{E}_{P(\mathbf{x}_t,t)}\Big[\big\Vert \mathbf{s}_{\theta}(\mathbf{x}_t,t) - \nabla_{\mathbf{x}}\log P(\mathbf{x}_t,t)\big\Vert^2\Big].
 \end{equation}
 </div>
 
@@ -1122,7 +1122,7 @@ Why the score rather than the density itself? Two reasons:
 - **The score loses no information.** If two densities have the same score everywhere, then their logarithms differ by a constant, so the densities differ by a constant factor. Since both integrate to $$1$$, the factor is $$1$$ and the densities are equal. (This assumes the densities are positive on a connected region, which is the case for noised data.)
 - **The score does not care about the normalization constant.** Any density can be written as $$P(\mathbf{x})=e^{-E(\mathbf{x})}/Z$$, where $$Z=\int e^{-E}\,d\mathbf{x}$$ is usually impossible to compute in high dimensions. But $$\nabla_{\mathbf{x}}\log P=-\nabla_{\mathbf{x}}E-\nabla_{\mathbf{x}}\log Z=-\nabla_{\mathbf{x}}E$$, because $$Z$$ is a constant. So we never have to deal with an intractable normalization constant.
 
-But we still have another problem. How do we determine $$\nabla_{\mathbf{x}}\log P(\mathbf{x}_t,t)$$, which appears in the loss? We do not know $$P(\mathbf{x}_t,t)$$: we only have samples of data. The trick is to trade $$P(\mathbf{x}_t,t)$$ for $$P(\mathbf{x}_t,t\mid\mathbf{x}_0,0)$$, whose closed form expression we already know from equation $$\eqref{eq:difffinal}$$.
+But we still have another problem. How do we determine $$\nabla_{\mathbf{x}}\log P(\mathbf{x}_t,t)$$, which appears in the loss? We do not know $$P(\mathbf{x}_t,t)$$: we only have samples of data. The trick is to trade $$P(\mathbf{x}_t,t)$$ for $$P(\mathbf{x}_t,t\mid\mathbf{x}_0,0)$$, whose closed form expression we already know from equation (102).
 
 ## 4.2 Denoising Score Matching
 
@@ -1133,7 +1133,7 @@ The data $$\mathcal{D}$$ that we have are samples from the distribution $$P(\mat
 \begin{aligned}
 \mathcal{L}(\theta)=&\;\mathbb{E}_{P(\mathbf{x}_t,t)}\big[\Vert \mathbf{s}_{\theta}(\mathbf{x}_t,t)\Vert^2\big]+\mathbb{E}_{P(\mathbf{x}_t,t)}\big[\Vert \nabla_{\mathbf{x}}\log P(\mathbf{x}_t,t)\Vert^2\big] \cr
 &-2\,\mathbb{E}_{P(\mathbf{x}_t,t)}\big[ \mathbf{s}_{\theta}(\mathbf{x}_t,t)^T\nabla_{\mathbf{x}}\log P(\mathbf{x}_t,t)\big].
-\end{aligned} \label{eq:sml}
+\end{aligned}
 \end{equation}
 </div>
 
@@ -1150,7 +1150,7 @@ $$
 \end{aligned}
 $$
 
-Here $$dV$$ means integration over $$\mathbf{x}_t$$. Step by step: the 2nd line uses $$P\,\nabla\log P=\nabla P$$; the 3rd line writes the density of noisy data as an average over clean data (equation $$\eqref{eq:ck2}$$); in the 4th step we moved the gradient inside the $$\mathbf{x}_0$$-integral, which we can do because the gradient acts on $$\mathbf{x}_t$$ and not on $$\mathbf{x}_0$$; the last step uses $$\nabla P=P\,\nabla\log P$$ again, now for the conditional density. Plugging this into equation $$\eqref{eq:sml}$$ (and writing the first term also as an average over $$\mathbf{x}_0$$ and then $$\mathbf{x}_t$$, which is the same thing), and adding a $$\theta$$-independent term (the 2nd term below), we get
+Here $$dV$$ means integration over $$\mathbf{x}_t$$. Step by step: the 2nd line uses $$P\,\nabla\log P=\nabla P$$; the 3rd line writes the density of noisy data as an average over clean data (equation (47)); in the 4th step we moved the gradient inside the $$\mathbf{x}_0$$-integral, which we can do because the gradient acts on $$\mathbf{x}_t$$ and not on $$\mathbf{x}_0$$; the last step uses $$\nabla P=P\,\nabla\log P$$ again, now for the conditional density. Plugging this into equation (109) (and writing the first term also as an average over $$\mathbf{x}_0$$ and then $$\mathbf{x}_t$$, which is the same thing), and adding a $$\theta$$-independent term (the 2nd term below), we get
 
 <div>
 \begin{equation}
@@ -1158,11 +1158,11 @@ Here $$dV$$ means integration over $$\mathbf{x}_t$$. Step by step: the 2nd line 
 \mathcal{L}_{\text{DSM}}(\theta)=&\;\mathbb{E}_{P(\mathbf{x}_t,t)}\big[\Vert \mathbf{s}_{\theta}(\mathbf{x}_t,t)\Vert^2\big]+\mathbb{E}_{P(\mathbf{x}_0,0)}\mathbb{E}_{P(\mathbf{x}_t,t\mid\mathbf{x}_0,0)}\big[\Vert \nabla_{\mathbf{x}}\log P(\mathbf{x}_t,t\mid\mathbf{x}_0,0)\Vert^2\big] \cr
 &-2\,\mathbb{E}_{P(\mathbf{x}_0,0)}\mathbb{E}_{P(\mathbf{x}_t,t\mid\mathbf{x}_0,0)}\big[\mathbf{s}_{\theta}(\mathbf{x}_t,t)^T\nabla_{\mathbf{x}}\log P(\mathbf{x}_t,t\mid\mathbf{x}_0,0)\big] \cr
 =&\;\mathbb{E}_{P(\mathbf{x}_0,0)}\mathbb{E}_{P(\mathbf{x}_t,t\mid\mathbf{x}_0,0)}\Big[\big\Vert \mathbf{s}_{\theta}(\mathbf{x}_t,t) - \nabla_{\mathbf{x}}\log P(\mathbf{x}_t,t\mid\mathbf{x}_0,0)\big\Vert^2\Big].
-\end{aligned} \label{eq:sml1}
+\end{aligned}
 \end{equation}
 </div>
 
-This is called the **denoising score matching** loss. Because we removed one $$\theta$$-independent term and added a different one, it is not equal to the original loss $$\eqref{eq:smloss}$$; the two differ by a constant $$C$$ that does not depend on $$\theta$$:
+This is called the **denoising score matching** loss. Because we removed one $$\theta$$-independent term and added a different one, it is not equal to the original loss (108); the two differ by a constant $$C$$ that does not depend on $$\theta$$:
 
 <div>
 \begin{equation}
@@ -1188,7 +1188,7 @@ where we used Bayes' rule $$P(\mathbf{x}_0\mid\mathbf{x}_t)=P(\mathbf{x}_0)P(\ma
 
 ## 4.3 The Target in Closed Form, and Predicting the Noise
 
-Using $$\eqref{eq:difffinal}$$ and the notation $$\eqref{eq:alphasigma}$$, $$P(\mathbf{x}_t,t\mid\mathbf{x}_0,0)\propto\exp\left(-\frac{\Vert\mathbf{x}_t-\alpha_t\mathbf{x}_0\Vert^2}{2\sigma_t^2}\right)$$, so
+Using (102) and the notation (103), $$P(\mathbf{x}_t,t\mid\mathbf{x}_0,0)\propto\exp\left(-\frac{\Vert\mathbf{x}_t-\alpha_t\mathbf{x}_0\Vert^2}{2\sigma_t^2}\right)$$, so
 
 <div>
 \begin{equation}
@@ -1196,13 +1196,13 @@ Using $$\eqref{eq:difffinal}$$ and the notation $$\eqref{eq:alphasigma}$$, $$P(\
 \end{equation}
 </div>
 
-where in the last step we used $$\eqref{eq:oneshot}$$. The target is simply the (scaled, negated) noise that was added. In words: the score points from the noisy sample back towards the clean one.
+where in the last step we used (104). The target is simply the (scaled, negated) noise that was added. In words: the score points from the noisy sample back towards the clean one.
 
 The size of this target is about $$1/\sigma_t$$, which becomes very large for small $$t$$ (little noise). If we simply average the loss over $$t$$, those small-$$t$$ terms dominate and make training unstable. The standard fix is to weight the loss at time $$t$$ by $$\lambda(t)$$, most commonly $$\lambda(t)=\sigma_t^2$$, which makes every time contribute on the same scale. To get a loss averaged over time, we use
 
 <div>
 \begin{equation}
-\mathcal{L}(\theta) = \mathbb{E}_{t\sim U(\varepsilon,T)}\,\mathbb{E}_{P(\mathbf{x}_0,0)}\,\mathbb{E}_{P(\mathbf{x}_t,t\mid\mathbf{x}_0,0)}\Big[\lambda(t)\,\big\Vert \mathbf{s}_{\theta}(\mathbf{x}_t,t) - \nabla_{\mathbf{x}}\log P(\mathbf{x}_t,t\mid\mathbf{x}_0,0)\big\Vert^2\Big]. \label{eq:smtime}
+\mathcal{L}(\theta) = \mathbb{E}_{t\sim U(\varepsilon,T)}\,\mathbb{E}_{P(\mathbf{x}_0,0)}\,\mathbb{E}_{P(\mathbf{x}_t,t\mid\mathbf{x}_0,0)}\Big[\lambda(t)\,\big\Vert \mathbf{s}_{\theta}(\mathbf{x}_t,t) - \nabla_{\mathbf{x}}\log P(\mathbf{x}_t,t\mid\mathbf{x}_0,0)\big\Vert^2\Big].
 \end{equation}
 </div>
 
@@ -1224,10 +1224,10 @@ This gives a convenient loss function for training. Each training step is:
 
 1. Sample a time $$t$$ uniformly from $$\varepsilon$$ to $$T$$.
 2. Get a sample $$\mathbf{x}_0$$ from the dataset.
-3. Get a sample at time $$t$$ conditioned on this data point using equation $$\eqref{eq:difffinal}$$, i.e. draw $$\epsilon\sim\mathcal{N}(0,\mathbf{I})$$ and set $$\mathbf{x}_t=\alpha_t\mathbf{x}_0+\sigma_t\epsilon$$.
+3. Get a sample at time $$t$$ conditioned on this data point using equation (102), i.e. draw $$\epsilon\sim\mathcal{N}(0,\mathbf{I})$$ and set $$\mathbf{x}_t=\alpha_t\mathbf{x}_0+\sigma_t\epsilon$$.
 4. Evaluate the loss $$\lambda(t)\,\Vert\mathbf{s}_\theta(\mathbf{x}_t,t)+\epsilon/\sigma_t\Vert^2$$ and take a gradient step on $$\theta$$.
 
-Notice that this whole procedure relies on the closed form expression for $$P(\mathbf{x}_t,t\mid\mathbf{x}_0,0)$$ given in equation $$\eqref{eq:difffinal}$$. This is why diffusion models use linear SDEs (Section 2.10).
+Notice that this whole procedure relies on the closed form expression for $$P(\mathbf{x}_t,t\mid\mathbf{x}_0,0)$$ given in equation (102). This is why diffusion models use linear SDEs (Section 2.10).
 
 ## 4.5 Sampling
 
@@ -1243,17 +1243,17 @@ d\mathbf{x}=\left(-\frac{1}{2}\beta(t)\,\mathbf{x}-\beta(t)\,\mathbf{s}_{\theta}
 
 <div>
 \begin{equation}
-\mathbf{x}_{t-\Delta t}=\mathbf{x}_t+\left(\frac{1}{2}\beta(t)\,\mathbf{x}_t+\beta(t)\,\mathbf{s}_\theta(\mathbf{x}_t,t)\right)\Delta t+\sqrt{\beta(t)\Delta t}\;\mathbf{z},\qquad\mathbf{z}\sim\mathcal{N}(0,\mathbf{I}). \label{eq:sampler}
+\mathbf{x}_{t-\Delta t}=\mathbf{x}_t+\left(\frac{1}{2}\beta(t)\,\mathbf{x}_t+\beta(t)\,\mathbf{s}_\theta(\mathbf{x}_t,t)\right)\Delta t+\sqrt{\beta(t)\Delta t}\;\mathbf{z},\qquad\mathbf{z}\sim\mathcal{N}(0,\mathbf{I}).
 \end{equation}
 </div>
 
 The full sampling procedure is:
 
 1. Draw $$\mathbf{x}_T\sim\mathcal{N}(0,\mathbf{I})$$ (pure noise; this is justified at the end of Section 3.3).
-2. For $$t=T,\ T-\Delta t,\ \ldots,\ \Delta t$$: apply $$\eqref{eq:sampler}$$ with a fresh $$\mathbf{z}$$ at each step.
+2. For $$t=T,\ T-\Delta t,\ \ldots,\ \Delta t$$: apply (117) with a fresh $$\mathbf{z}$$ at each step.
 3. Return $$\mathbf{x}_0$$. (The last step is often taken without the noise term $$\mathbf{z}$$.)
 
-Alternatively, replace $$\nabla\log P$$ by $$\mathbf{s}_\theta$$ in the probability flow ODE $$\eqref{eq:pfode}$$ and integrate it from $$T$$ to $$0$$ with any standard ODE solver. This needs no random numbers after the first draw and usually fewer steps. In both cases the error decreases as $$\Delta t$$ gets smaller, which is why samplers typically use from tens to a thousand steps. A further refinement (predictor-corrector sampling) alternates each reverse step with a few steps of the Langevin dynamics $$\eqref{eq:langevin}$$ at the current time $$t$$, which uses the same score network to pull the sample closer to $$P(\mathbf{x},t)$$.
+Alternatively, replace $$\nabla\log P$$ by $$\mathbf{s}_\theta$$ in the probability flow ODE (107) and integrate it from $$T$$ to $$0$$ with any standard ODE solver. This needs no random numbers after the first draw and usually fewer steps. In both cases the error decreases as $$\Delta t$$ gets smaller, which is why samplers typically use from tens to a thousand steps. A further refinement (predictor-corrector sampling) alternates each reverse step with a few steps of the Langevin dynamics (42) at the current time $$t$$, which uses the same score network to pull the sample closer to $$P(\mathbf{x},t)$$.
 
 # 5. Summary
 
