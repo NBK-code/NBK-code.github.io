@@ -148,13 +148,7 @@ We now make the steps smaller and more frequent, $$N\rightarrow\infty$$. We have
 
 The quantity in brackets is exactly what the central limit theorem is about: for independent, identically distributed variables with mean $$0$$ and variance $$1$$, the distribution of $$\frac{1}{\sqrt{N}}\sum_{i=1}^N \xi_i$$ tends to the standard Gaussian $$\mathcal{N}(0,1)$$ as $$N\rightarrow\infty$$. Multiplying a standard Gaussian by the constant $$\sigma\sqrt{\Delta t}$$ gives a Gaussian with variance $$\sigma^2\Delta t$$. Therefore the distribution of the position after time $$\Delta t$$ is
 
-\begin{equation} p(x(\Delta t)) = \lim_{N \to \infty} p\left(\sum_{i=1}^N w_i \right) = \mathcal{N}(0, \sigma^2\Delta t). \end{equation}. Therefore
-
-<div>
-\begin{equation}
-p(x(\Delta t)) = \lim_{N \to \infty} p\left(\sum_{i=1}^N w_i \right) = \mathcal{N}(0, \sigma^2\Delta t).
-\end{equation}
-</div>
+\begin{equation} p(x(\Delta t)) = \lim_{N \to \infty} p\left(\sum_{i=1}^N w_i \right) = \mathcal{N}(0, \sigma^2\Delta t). \end{equation}.
 
 We are also interested in another probability distribution,
 
@@ -175,8 +169,8 @@ p(\Delta x) = \mathcal{N}(0, \sigma^2\Delta t).
 Now we take the limit $$\Delta t \rightarrow dt$$ and $$\Delta x \rightarrow dx$$:
 
 <div>
-\begin{equation}
-p(dx) = \mathcal{N}(0,\sigma^2 dt). \label{eq:bm}
+\begin{equation}\label{eq:bm}
+p(dx) = \mathcal{N}(0,\sigma^2 dt). 
 \end{equation}
 </div>
 
