@@ -142,7 +142,13 @@ N\delta d^2 = \frac{\Delta t}{\delta t}\delta d^2 .
 \end{equation}
 </div>
 
-We now make the steps smaller and more frequent, $$N\rightarrow\infty$$. We have to be careful about how $$\delta d$$ shrinks. If $$\delta d$$ shrinks too slowly, the variance blows up; if it shrinks too fast, the particle does not move at all. The only interesting choice is to keep the ratio $$\delta d^2/\delta t$$ constant, which we call $$\sigma^2$$, i.e. $$\delta d=\sigma\sqrt{\delta t}$$. Then the variance is $$\sigma^2\Delta t$$ for every $$N$$. Finally, by the central limit theorem, a sum of many independent, identically distributed steps with finite variance becomes Gaussian. Therefore
+We now make the steps smaller and more frequent, $$N\rightarrow\infty$$. We have to be careful about how $$\delta d$$ shrinks. If $$\delta d$$ shrinks too slowly, the variance blows up; if it shrinks too fast, the particle does not move at all. The only interesting choice is to keep the ratio $$\delta d^2/\delta t$$ constant, which we call $$\sigma^2$$, i.e. $$\delta d=\sigma\sqrt{\delta t}$$. Then the variance is $$\sigma^2\Delta t$$ for every $$N$$. Now we know the mean and variance of the distribution of the displacement in the interval $$\Delta t$$ as $$N\rightarrow\infty$$. But what is the actual probability distribution?  Write each step as $$w_i=\delta d\,\xi_i$$, where $$\xi_i=\pm1$$ with probability $$\frac{1}{2}$$ each. The $$\xi_i$$ are independent, have mean $$0$$ and variance $$1$$, and, unlike $$w_i$$, their distribution does not change with $$N$$. Using $$\delta d=\sigma\sqrt{\Delta t/N}$$,
+
+\begin{equation} \sum_{i=1}^N w_i = \sigma\sqrt{\frac{\Delta t}{N}}\sum_{i=1}^N\xi_i = \sigma\sqrt{\Delta t}\;\left(\frac{1}{\sqrt{N}}\sum_{i=1}^N \xi_i\right). \end{equation}
+
+The quantity in brackets is exactly what the central limit theorem is about: for independent, identically distributed variables with mean $$0$$ and variance $$1$$, the distribution of $$\frac{1}{\sqrt{N}}\sum_{i=1}^N \xi_i$$ tends to the standard Gaussian $$\mathcal{N}(0,1)$$ as $$N\rightarrow\infty$$. Multiplying a standard Gaussian by the constant $$\sigma\sqrt{\Delta t}$$ gives a Gaussian with variance $$\sigma^2\Delta t$$. Therefore the distribution of the position after time $$\Delta t$$ is
+
+\begin{equation} p(x(\Delta t)) = \lim_{N \to \infty} p\left(\sum_{i=1}^N w_i \right) = \mathcal{N}(0, \sigma^2\Delta t). \end{equation}. Therefore
 
 <div>
 \begin{equation}
