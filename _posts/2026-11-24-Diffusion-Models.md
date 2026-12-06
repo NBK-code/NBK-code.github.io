@@ -262,7 +262,7 @@ dw^2 \rightarrow \sigma^2 dt,\qquad dw\,dt\rightarrow 0,\qquad dt^2\rightarrow 0
 \end{equation}
 </div>
 
-Note that $$dw$$ itself is *kept*; it is not replaced by its average $$0$$. Only $$dw^2$$ is replaced by a non-random quantity. Why is that allowed? $$dw^2$$ is random, but its fluctuations are negligible once we add up many of them. Split an interval $$[0,t]$$ into $$n$$ pieces of length $$t/n$$, with increments $$\Delta w_1,\ldots,\Delta w_n$$. Then
+Note that $$dw$$ itself is *kept*; it is not replaced by its average $$0$$. And $$dw^2$$ is replaced by a non-random quantity $$\sigma^2 dt$$, even when $$dw$$ itself is random. Why is that allowed? $$dw^2$$ is random, but its fluctuations are negligible once we add up many of them. Split an interval $$[0,t]$$ into $$n$$ pieces of length $$t/n$$, with increments $$\Delta w_1,\ldots,\Delta w_n$$. Then
 
 <div>
 \begin{equation}
