@@ -169,7 +169,7 @@ p(\Delta x) = \mathcal{N}(0, \sigma^2\Delta t).
 Now we take the limit $$\Delta t \rightarrow dt$$ and $$\Delta x \rightarrow dx$$:
 
 <div>
-\begin{equation}\label{eq:bm}
+\begin{equation}
 p(dx) = \mathcal{N}(0,\sigma^2 dt). 
 \end{equation}
 </div>
